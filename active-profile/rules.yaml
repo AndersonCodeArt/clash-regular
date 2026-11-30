@@ -1,0 +1,23 @@
+# Profile Enhancement Rules Template for Clash Verge
+
+prepend:
+  - DOMAIN-SUFFIX,turingpic.com,DIRECT
+  - DOMAIN-SUFFIX,new.turingpic.com,DIRECT
+  - DOMAIN-SUFFIX,tencentcloudapi.com,DIRECT
+  - DOMAIN-SUFFIX,myqcloud.com,DIRECT
+  - DOMAIN-SUFFIX,cloudbase.net,DIRECT
+  - DOMAIN-SUFFIX,duitang.com,DIRECT
+  - DOMAIN-SUFFIX,dtstatic.com,DIRECT
+  - DOMAIN-SUFFIX,cancanyanxuan.xyz,DIRECT
+  - DOMAIN-SUFFIX,vivo.com.cn,DIRECT
+  - DOMAIN-SUFFIX,huawei.com,DIRECT
+  - DOMAIN-SUFFIX,oppomobile.com,DIRECT
+  - DOMAIN-SUFFIX,mi.com,DIRECT
+  - DOMAIN-SUFFIX,beian.gov.cn,DIRECT
+  - DOMAIN-SUFFIX,mps.gov.cn,DIRECT
+  - IP-CIDR,223.5.5.5/32,DIRECT,no-resolve
+  - IP-CIDR,119.29.29.29/32,DIRECT,no-resolve
+
+append: []
+
+delete: []

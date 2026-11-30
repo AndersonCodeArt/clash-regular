@@ -1,0 +1,29 @@
+# Profile Enhancement Merge Template for Clash Verge
+
+profile:
+  store-selected: true
+
+# Claude 全家族、生态依赖与 STUN/TURN 协议端口置顶强制走代理
+prepend-rules:
+  - PROCESS-NAME,claude,REJECT # claude-cli-monitor:netblock
+  - PROCESS-PATH-REGEX,wechatwebdevtools\.app,DIRECT
+  - DST-PORT,3478,Ganbei-Residential
+  - DST-PORT,5349,Ganbei-Residential
+  - DST-PORT,19302,Ganbei-Residential
+  - DOMAIN,stun.miwifi.com,Ganbei-Residential
+  - DOMAIN,stun.chat.bilibili.com,Ganbei-Residential
+  - DOMAIN-SUFFIX,claude.ai,Claude
+  - DOMAIN-SUFFIX,claude.com,Claude
+  - DOMAIN-SUFFIX,anthropic.com,Claude
+  - DOMAIN-SUFFIX,claudeusercontent.com,Claude
+  - DOMAIN-SUFFIX,claudemcpcontent.com,Claude
+  - DOMAIN-SUFFIX,claudemcpclient.com,Claude
+  - DOMAIN-SUFFIX,challenges.cloudflare.com,Ganbei-Residential
+  - DOMAIN-SUFFIX,datadoghq.com,Ganbei-Residential
+  - DOMAIN-SUFFIX,segment.io,Ganbei-Residential
+  - DOMAIN-SUFFIX,stripe.com,Ganbei-Residential
+  - DOMAIN-SUFFIX,stripe.network,Ganbei-Residential
+  - DOMAIN-SUFFIX,stripecdn.com,Ganbei-Residential
+  - DOMAIN-SUFFIX,intercom.io,Ganbei-Residential
+  - DOMAIN-SUFFIX,intercomcdn.com,Ganbei-Residential
+  - DOMAIN-SUFFIX,intercomassets.com,Ganbei-Residential
